@@ -42,4 +42,4 @@ With a 4.7 µs sync and standard NTSC timing, the decoder gives the same picture
 
 ## Build
 
-Quartus 17.0.2 Lite, seed 7. Logic 35,770 ALMs (85%), DSP blocks 109/112, RAM blocks 530/553 (96%). Worst setup slack is +0.080 ns and hold slack +0.251 ns at the slow 100 °C corner the MiSTer flow signs off on, so timing passes. Removing the scandoubler, HQ2x and the core's scanline effects frees 25 memory blocks.
+Quartus 17.0.2 Lite, seed 3. Logic 35,726 ALMs (85%), DSP blocks 109/112, RAM blocks 530/553 (96%). Worst setup slack is +0.397 ns and hold slack +0.250 ns at the slow 100 °C corner the MiSTer flow signs off on, so timing passes. Removing the scandoubler, HQ2x and the core's scanline effects frees 25 memory blocks.
